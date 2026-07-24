@@ -1,0 +1,9 @@
+# OSX files
+.DS_Store
+
+# project files
+.idea
+
+#logs
+!hindsight-logs
+hindsight-logs/*
